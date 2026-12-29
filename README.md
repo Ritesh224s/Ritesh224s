@@ -1,107 +1,111 @@
 <div align="center">
 
-<img width="100%" src="./profile/neural.svg" alt="Ritesh Deshmukh – AI and Web Development" />
+<img width="100%" src="./profile/neural.svg" alt="Ritesh Deshmukh - Neural Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=780&height=70&lines=Associate+AI%2FML+Engineer+%40+Willovate;Building+practical+AI+and+software+solutions;Python+%7C+Flask+%7C+FastAPI+%7C+React+%7C+Docker" alt="Typing animation" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=780&height=70&lines=Associate+AI%2FML+Engineer+%40+Willovate;Building+Intelligent+Systems;Python+%7C+Flask+%7C+FastAPI+%7C+React+%7C+Docker" alt="Typing animation: Associate AI/ML Engineer @ Willovate, Building Intelligent Systems, Python | Flask | FastAPI | React | Docker" />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/ritesh-deshmukh-817b0333b">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoSize=22" height="36" alt="LinkedIn" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:riteshdeshmukh8459@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" height="38" alt="Email"/>
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoSize=22" height="36" alt="Gmail" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="https://github.com/Ritesh224s">
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&logoSize=22" height="36" alt="GitHub" />
 </a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/ritesh-deshmukh-817b0333b">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="mailto:riteshdeshmukh8459@gmail.com">Email</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/Ritesh224s">GitHub</a>
-&nbsp; · &nbsp;
-<img src="https://komarev.com/ghpvc/?username=Ritesh224s&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Ritesh224s&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## 💫 About Me
+## About Me
 
-- 💼 **Associate AI/ML Engineer** at Willovate Pvt. Ltd. since Dec 2025
-- 🧩 Building and improving practical AI-enabled applications.
-- 💻 Interested in machine learning, backend development and full-stack engineering.
-- 🎓 B.Tech in **Mechanical Engineering**, JD College of Engineering & Management (2026).
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,numpy,pandas,flask,fastapi,react,js,nodejs,mongodb,docker,git,github,vscode,postman,jupyter&perline=9&theme=dark" alt="Languages and tools"/>
-</p>
+- **Role:** Associate AI/ML Engineer at **Willovate Pvt. Ltd.** since December 2025.
+- **Focus:** Machine Learning and Deep Learning.
+- **Engineering:** AI applications and full-stack software development.
+- **Education:** B.Tech in **Mechanical Engineering**, JD College of Engineering & Management (2026).
 
 ---
 
-## 💼 Experience
+## Languages & Tools
 
-<p align="center">
-  <img width="100%" src="./profile/experience.svg" alt="Professional experience timeline"/>
-</p>
+<div align="center">
 
----
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,flask,fastapi,react,js,nodejs,html,css,mongodb,postgres,docker,git,github,vscode,postman&perline=17" alt="Languages and Tools icons" />
+</a>
 
-## 🚀 Featured Projects
-
-<p align="center">
-  <img width="100%" src="./profile/projects.svg" alt="Featured projects"/>
-</p>
+</div>
 
 ---
 
-## 📊 GitHub Insights
+## Experience
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ritesh224s&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritesh224s&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Contribution%20progress-36%20%2F%20202%20goal-2f80ed?style=for-the-badge" alt="36 contributions toward a personal goal of 202"/>
-</p>
-
-<p align="center">
-  <img width="85%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
-</p>
+<div align="center">
+<img width="100%" src="./profile/experience.svg" alt="Experience Timeline" />
+</div>
 
 ---
 
-## 🏅 Certifications
+## Featured Projects
 
-- 🥇 **AI Engineer Career Path** – Microsoft Learn
-- 📈 **Data Analyst Career Path** – Microsoft
-- 🎓 **The Definitive Guide to Innovate With AI** – Udemy
+<div align="center">
+<img width="100%" src="./profile/projects.svg" alt="Featured Projects" />
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## GitHub Analytics
 
-<p align="center">
-  I'm open to AI/ML engineering opportunities, collaborations and interesting projects.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:riteshdeshmukh8459@gmail.com">
-    <img src="https://img.shields.io/badge/Contact%20Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me"/>
-  </a>
-</p>
+<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+<img width="49%" src="./profile/top-langs.svg" alt="Most Used Languages" />
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer"/>
-</p>
+<br/><br/>
+
+<img width="75%" src="./profile/streak.svg" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img width="100%" src="./profile/snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## Certifications
+
+- **AI Engineer Career Path** – Microsoft Learn
+- **Data Analyst Career Path** – Microsoft
+- **The Definitive Guide to Innovate With AI** – Udemy
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+Open to AI/ML engineering roles, collaborations, and software projects.
+
+<br/>
+
+<a href="mailto:riteshdeshmukh8459@gmail.com">
+  <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoSize=22" height="36" alt="Email Me" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer wave" />
+
+</div>
