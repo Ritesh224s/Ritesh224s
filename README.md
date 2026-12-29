@@ -1,72 +1,104 @@
-<div align="center">
-<img width="100%" src="./profile/neural.svg" alt="Ritesh Deshmukh – AI + Web Development" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&multiline=true\&width=760\&height=90\&lines=%3E+Associate+AI%2FML+Engineer+%40+Willovate;%3E+Building+intelligent+systems+%2B+full-stack+web+apps;%3E+Autonomous+AI+Drones+%F0%9F%9A%81+%7C+Computer+Vision+%7C+RAG;%3E+Python+%7C+Flask+%7C+FastAPI+%7C+React+%7C+Docker" alt="Typing animation" />
-<br/>
-![LinkedIn](https://www.linkedin.com/in/ritesh-deshmukh-817b0333b)
-![Email](mailto:riteshdeshmukh8459@gmail.com)
-![GitHub](https://github.com/Ritesh224s)
-![Profile views](https://komarev.com/ghpvc/?username=Ritesh224s&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
-</div>
+# 👋 Hi, I'm Ritesh Deshmukh
+
+\<p align="center">
+&#x20; \<img width="100%" src="./profile/neural.svg" alt="Ritesh Deshmukh - AI and Web Development" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00D9FF&center=true&vCenter=true&width=800&height=100&lines=Associate+AI%2FML+Engineer+%40+Willovate;Building+Intelligent+Systems+%26+Full-Stack+Apps;Computer+Vision+%7C+Deep+Learning+%7C+RAG;Autonomous+AI+Drones+%7C+Generative+AI](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=800\&height=100\&lines=Associate+AI%2FML+Engineer+%40+Willovate;Building+Intelligent+Systems+%26+Full-Stack+Apps;Computer+Vision+%7C+Deep+Learning+%7C+RAG;Autonomous+AI+Drones+%7C+Generative+AI)" alt="Typing animation" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/ritesh-deshmukh-817b0333b](https://www.linkedin.com/in/ritesh-deshmukh-817b0333b)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:riteshdeshmukh8459\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Ritesh224s](https://github.com/Ritesh224s)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ritesh224s&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Ritesh224s\&style=for-the-badge\&color=0e75b6\&label=PROFILE+VIEWS)" alt="Profile views"/>
+\</p>
+
 ---
-💫 About Me
-💼 Associate AI/ML Engineer at Willovate Pvt. Ltd. since Dec 2025
-🧠 Focused on Machine Learning, Deep Learning and Computer Vision
-🤖 Working with LLMs, RAG and Generative AI (Gemini API, Google Generative AI)
-🚁 Building an autonomous AI drone with a live web command center
-🎓 B.Tech Mechanical Engineering, JD College of Engineering & Management (2026)
+
+## 💫 About Me
+
+- 💼 Associate AI/ML Engineer at **Willovate Pvt. Ltd.**
+- 🧠 Interested in Machine Learning, Deep Learning and Computer Vision.
+- 🤖 Exploring LLMs, RAG and Generative AI.
+- 🚁 Building an Autonomous AI Drone with a live web command center.
+- 🎓 B.Tech in Mechanical Engineering (2026).
+- 🚀 Passionate about building intelligent and scalable technology solutions.
+
 ---
-🛠️ Languages and Tools
-<div align="center">
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="56" alt="Python"/></a> 
-<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" height="56" alt="TensorFlow"/></a> 
-<a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" height="56" alt="PyTorch"/></a> 
-<a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv" height="56" alt="OpenCV"/></a> 
-<a href="https://numpy.org/"><img src="https://skillicons.dev/icons?i=numpy" height="56" alt="NumPy"/></a> 
-<a href="https://pandas.pydata.org/"><img src="https://skillicons.dev/icons?i=pandas" height="56" alt="Pandas"/></a> 
-<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="56" alt="Flask"/></a> 
-<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="56" alt="FastAPI"/></a> 
-<a href="https://streamlit.io/"><img src="https://skillicons.dev/icons?i=streamlit" height="56" alt="Streamlit"/></a> 
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="56" alt="MongoDB"/></a> 
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="56" alt="Docker"/></a> 
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="56" alt="Git"/></a> 
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="56" alt="GitHub"/></a> 
-<a href="https://jupyter.org/"><img src="https://skillicons.dev/icons?i=jupyter" height="56" alt="Jupyter"/></a> 
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="56" alt="VS Code"/></a> 
-<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="56" alt="Postman"/></a>
-<br/><br/>
-<sub>Also working with: Keras · XGBoost · YOLOv8 · MAVSDK · PX4 · Gemini API · RAG</sub>
-</div>
+
+## 🛠️ Languages & Technologies
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,numpy,pandas,flask,fastapi&theme=dark](https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,numpy,pandas,flask,fastapi\&theme=dark)" alt="AI and Python technologies"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,javascript,html,css,nodejs,mongodb,docker,git,github,vscode,postman,jupyter&theme=dark](https://skillicons.dev/icons?i=react,javascript,html,css,nodejs,mongodb,docker,git,github,vscode,postman,jupyter\&theme=dark)" alt="Development technologies"/>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Also exploring: Keras · XGBoost · YOLOv8 · MAVSDK · PX4 · Gemini API · RAG\</sub>
+\</p>
+
 ---
-💼 Experience
-<div align="center">
-<img width="100%" src="./profile/experience.svg" alt="Experience timeline: Willovate (current) and Elevate Labs" />
-</div>
+
+## 💼 Professional Experience
+
+\<p align="center">
+&#x20; \<img width="100%" src="./profile/experience.svg" alt="Professional experience timeline"/>
+\</p>
+
 ---
-🚀 Featured Projects
-<div align="center">
-<img width="100%" src="./profile/projects.svg" alt="Featured projects" />
-</div>
+
+## 🚀 Featured Projects
+
+\<p align="center">   \<img width="100%" src="./profile/projects.svg" alt="Featured projects"/> \</p>
+
 ---
-📊 GitHub Insights
-<div align="center">
-<img width="48%" src="./profile/stats.svg" alt="GitHub stats"/>
-<img width="48%" src="./profile/top-langs.svg" alt="Top languages"/>
-<br/><br/>
-<img width="65%" src="./profile/streak.svg" alt="GitHub streak"/>
-<br/><br/>
-<img width="100%" src="./profile/snake.svg" alt="Contribution snake"/>
-</div>
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
+&#x20; \<img width="49%" src="./profile/top-langs.svg" alt="Top programming languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
+\</p>
+
 ---
-🏅 Certifications
-🥇 AI Engineer Career Path: Microsoft Learn
-📈 Data Analyst Career Path: Microsoft
-🎓 The Definitive Guide to Innovate With AI: Udemy
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img width="100%" src="./profile/snake.svg" alt="GitHub contribution snake animation"/>
+\</p>
+
 ---
-🤝 Let's Connect
-<div align="center">
-I'm open to AI/ML engineering roles, collaborations and interesting problems. Reach out anytime!
-<br/>
-![Hire me](mailto:riteshdeshmukh8459@gmail.com)
-<br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,50:203a43,100:0f2027\&height=120\&section=footer" alt="" />
-</div>
+
+## 🏅 Certifications
+
+- 🥇 AI Engineer Career Path – Microsoft Learn
+- 📈 Data Analyst Career Path – Microsoft
+- 🎓 The Definitive Guide to Innovate With AI – Udemy
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   I'm open to AI/ML engineering opportunities, collaborations and interesting projects. \</p>
+
+\<p align="center">   \<a href="mailto\:riteshdeshmukh8459\@gmail.com">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Work%20Together-Contact%20Me-00D9FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me"/>   \</a> \</p>
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,50:203a43,100:0f2027\&height=120\&section=footer)" alt="Footer"/>
+\</p>
